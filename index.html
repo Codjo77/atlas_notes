@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas Notes</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <!-- Préconnexion DNS immédiate vers Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Fonts en non-bloquant : media="print" puis swap vers "all" après chargement -->
+    <!-- Cette technique est la plus compatible (pas besoin de JS) -->
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap"
+      media="print"
+      onload="this.media='all'" />
+
+    <!-- Fallback si JS désactivé -->
+    <noscript>
+      <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" />
+    </noscript>
+
+    <!-- Styles critiques inline — évite le flash de contenu sans font avant chargement -->
+    <style>
+      :root { color-scheme: light; }
+      body {
+        margin: 0;
+        background: #ebf1ed;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      #root { min-height: 100vh; }
+    </style>
+
+    <meta name="description" content="Atlas Notes — un éditeur de notes pensé pour les longues réflexions, la clarté des dossiers et un vrai usage quotidien." />
+    <meta name="theme-color" content="#124d36" />
+  </head>
+  <body>
+    <div id="root">
+      <div class="app-loading">
+        <svg width="32" height="32" viewBox="0 0 42 42" fill="none">
+          <circle cx="21" cy="21" r="18" stroke="#124d36" stroke-width="4" stroke-dasharray="80 30" />
+        </svg>
+        Atlas Notes charge...
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

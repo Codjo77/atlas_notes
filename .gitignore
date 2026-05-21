@@ -1,0 +1,25 @@
+# Dépendances — ne jamais pousser sur GitHub
+node_modules/
+
+# Build Vite — généré automatiquement par Vercel
+dist/
+
+# Logs
+*.log
+vite-dev.log
+vite-dev.err.log
+vite-node.log
+vite-node.err.log
+
+# Environnement local
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
